@@ -1,0 +1,193 @@
+{
+  "appgroup_id": "6a02bbf973fd7479193f0472",
+  "appgroup_name": "Schlagloch-Melder",
+  "apps": {
+    "meldung_einreichen": {
+      "app_id": "6a02bba3cebe14e427fa9806",
+      "name": "Meldung einreichen",
+      "main": false,
+      "controls": {
+        "standort_aufnahme": {
+          "identifier": "standort_aufnahme",
+          "label": "Standort",
+          "type": "geo",
+          "subtype": null,
+          "fulltype": "geo",
+          "description": "A geographical location consisting of latitude, longitude and additional information (or `null`/`None`).\n\nThe field value will be an object with the keys `lat` (latitude as decimal degrees),\n`long` (longitude as decimal degrees) and `info` (additional information as a string).\n\nFor example: `{\"lat\": 51.313056, \"long\": -0.601944, \"info\": \"Woking, Woking Borough, Surrey, England\"}`.",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": true,
+          "in_expert_search": true
+        },
+        "groesse_auswahl": {
+          "identifier": "groesse_auswahl",
+          "label": "Größe",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`/`None`).\n\nThe available options are defined in the `lookup_data` attribute of this control.\n\nThe field value will be the key in this `lookup_data` attribute (or `null`/`None`).\n\nDisplayed as single-select field in HTML pages.",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "lookup_data": {
+            "klein": "Klein (bis 20 cm)",
+            "mittel": "Mittel (20-50 cm)",
+            "gross": "Groß (über 50 cm)"
+          }
+        },
+        "schweregrad_auswahl": {
+          "identifier": "schweregrad_auswahl",
+          "label": "Schweregrad",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "description": "One selected option of multiple available options (or `null`/`None`).\n\nThe available options are defined in the `lookup_data` attribute of this control.\n\nThe field value will be the key in this `lookup_data` attribute (or `null`/`None`).\n\nDisplayed as single-select field in HTML pages.",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": true,
+          "in_expert_search": true,
+          "lookup_data": {
+            "gering": "Gering - keine unmittelbare Gefahr",
+            "mittel": "Mittel - potenzielle Gefährdung",
+            "hoch": "Hoch - akute Gefahr"
+          }
+        },
+        "beschreibung_details": {
+          "identifier": "beschreibung_details",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea",
+          "description": "A string value that can contain multiple lines of text (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": true,
+          "in_expert_search": true
+        },
+        "behoerde_eingabe": {
+          "identifier": "behoerde_eingabe",
+          "label": "Zuständige Behörde",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": null,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": null,
+          "in_expert_search": true
+        },
+        "zustaendigkeitsbereich_eingabe": {
+          "identifier": "zustaendigkeitsbereich_eingabe",
+          "label": "Zuständigkeitsbereich",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": null,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": null,
+          "in_expert_search": true
+        },
+        "vorname_melder": {
+          "identifier": "vorname_melder",
+          "label": "Vorname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": null,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": null,
+          "in_expert_search": true
+        },
+        "nachname_melder": {
+          "identifier": "nachname_melder",
+          "label": "Nachname",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`/`None`).",
+          "required": null,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": null,
+          "in_expert_search": true
+        },
+        "email_melder": {
+          "identifier": "email_melder",
+          "label": "E-Mail-Adresse",
+          "type": "string",
+          "subtype": "email",
+          "fulltype": "string/email",
+          "description": "A valid email address (or `null`/`None`).",
+          "required": null,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": null,
+          "in_expert_search": true
+        },
+        "telefon_melder": {
+          "identifier": "telefon_melder",
+          "label": "Telefonnummer",
+          "type": "string",
+          "subtype": "tel",
+          "fulltype": "string/tel",
+          "description": "A valid telephone number (or `null`/`None`). Might include country prefix and should include area code.",
+          "required": null,
+          "in_list": false,
+          "in_mobile_list": false,
+          "in_text": false,
+          "in_structured_search": false,
+          "in_fulltext_search": null,
+          "in_expert_search": true
+        },
+        "foto_aufnahme": {
+          "identifier": "foto_aufnahme",
+          "label": "Foto des Schlaglochs",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file",
+          "description": "An uploaded file (or `null`/`None`).\n\nThe field value will be the URL to download the file in the form `https://test.living-apps.de/files/6a02bba3cebe14e427fa9806/data/<record-id>/<control-identifier>/<internal-id>` (or `null`/`None`).",
+          "required": null,
+          "in_list": true,
+          "in_mobile_list": true,
+          "in_text": true,
+          "in_structured_search": false,
+          "in_fulltext_search": true,
+          "in_expert_search": true
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Meldung einreichen"
+    ]
+  }
+}

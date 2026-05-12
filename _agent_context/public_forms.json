@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "meldung_einreichen",
+      "app_id": "6a02bba3cebe14e427fa9806",
+      "path": "/rest/apps/6a02bba3cebe14e427fa9806/records",
+      "allowed_fields": [
+        "standort_aufnahme",
+        "groesse_auswahl",
+        "schweregrad_auswahl",
+        "beschreibung_details",
+        "behoerde_eingabe",
+        "zustaendigkeitsbereich_eingabe",
+        "vorname_melder",
+        "nachname_melder",
+        "email_melder",
+        "telefon_melder"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Meldung einreichen — Formular"
+    }
+  ]
+}
